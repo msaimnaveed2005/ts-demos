@@ -1,11 +1,15 @@
 import React from 'react'
+// type UserProps = {
+//  children: React.ReactNode
+// }
 
-const User = (props: {name:string; age:number; isStudent:boolean}) => {
+interface UserProps {
+    children: React.ReactNode
+}
+const User = ({children}: UserProps) => {
   return (
     <div>
-        <h2>Name:{props.name}</h2>
-        <p>Age: {props.age}</p>
-        <p>Is Student: {props.isStudent ? 'Yes' : 'No'}</p>
+       <h1>{children}</h1>
     </div>
   )
 }
