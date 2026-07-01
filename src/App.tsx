@@ -1,12 +1,9 @@
-import React from 'react'
-import User from './components/User'
+import Button from './components/Button'
 
 const App = () => {
   return (
     <div>
-      <User>
-      <p>Hello</p>
-      </User>
+      <Button label="Click Me" onClick={() => alert('Button clicked!')} disabled={false} />
     </div>
   )
 }
